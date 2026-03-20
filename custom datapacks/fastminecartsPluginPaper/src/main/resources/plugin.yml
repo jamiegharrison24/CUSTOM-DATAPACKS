@@ -1,0 +1,17 @@
+name: FastMinecarts
+version: '${version}'
+main: com.jamie.fastminecarts.FastMinecarts
+api-version: '1.21'
+description: Safe high-speed minecarts for Paper
+authors: [Jamie]
+
+commands:
+  fastminecarts:
+    description: FastMinecarts admin command
+    usage: /fastminecarts <reload|speed <value>>
+    permission: fastminecarts.admin
+
+permissions:
+  fastminecarts.admin:
+    description: Access to FastMinecarts admin commands
+    default: op

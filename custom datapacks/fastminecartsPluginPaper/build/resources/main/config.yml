@@ -1,0 +1,13 @@
+# FastMinecarts Configuration
+# -------------------------------------------------------
+# Raises the vanilla maxSpeed cap on minecarts when a player is riding.
+# This must be >= the highest tier cap in your datapack or that tier
+# will be silently clamped by the vanilla physics engine.
+#
+# Datapack tier caps (blocks/tick):
+#   Tier 2 = 0.8
+#   Tier 3 = 1.6
+#   Tier 4 = 3.635  <-- this is the one that needs the cap raised
+#
+# The vanilla default is 0.4. Do not set this below 0.4.
+max-speed: 3.635

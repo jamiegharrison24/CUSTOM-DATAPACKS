@@ -1,0 +1,10 @@
+[
+  {
+    "function": "minecraft:set_components",
+    "components": {
+      "minecraft:custom_data": {
+        "betterbooks_master": true
+      }
+    }
+  }
+]
